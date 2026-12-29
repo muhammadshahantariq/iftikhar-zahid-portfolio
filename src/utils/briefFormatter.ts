@@ -23,7 +23,7 @@ export function createBriefReferenceCode(date: Date = new Date()): string {
   const y = date.getUTCFullYear();
   const m = String(date.getUTCMonth() + 1).padStart(2, '0');
   const d = String(date.getUTCDate()).padStart(2, '0');
-  return `SHN-${y}${m}${d}`;
+  return `IFZ-${y}${m}${d}`;
 }
 
 export function formatBriefMarkdown(
@@ -84,7 +84,7 @@ export function buildBriefFilename(input: ProjectBriefInput): string {
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '')
     .slice(0, 36);
-  return `shahan-brief-${slugBase || 'note'}.md`;
+  return `iftikhar-brief-${slugBase || 'note'}.md`;
 }
 
 export function downloadTextFile(filename: string, content: string): void {

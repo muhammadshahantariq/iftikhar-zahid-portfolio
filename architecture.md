@@ -1,27 +1,13 @@
-# Architecture & Design — Shahan® Portfolio
+# Architecture & Design — Iftikhar Zahid Portfolio
 
 ## Stack & Serving
-- **Application kind**: Pure static Vite + React 19 + TypeScript website (`features.server: false`, `features.database: false`).
-- **Build contract**: `pnpm install --frozen-lockfile && pnpm build` → outputs static bundle to `dist/`.
-- **Local preview**: `vite --host 0.0.0.0 --port 3000 --strictPort` managed via `webdev.config` `runtime/dev-commands`.
-- **Media & fonts**:
-  - Reuses the authorized 1920×1080 H.264 faststart interactive head-turn video at `public/media/feltling-hero.mp4` and poster fallback at `public/media/poster.webp`.
-  - Reuses bundled `HelveticaNowDisplay-Medium` and `HelveticaNowDisplayW01-Rg` `.woff2`/`.woff` fonts in `public/fonts/`.
-  - Custom product & software case study visuals stored in `public/media/`.
 
-## Module Layout
-- `src/config/siteConfig.ts`: Central editable brand copy, hero typewriter strings, intent pill mappings, navigation anchors (`Works`, `About`, `Process`, `Collaborate`), and placeholder contact email (`hello@shahan.example`).
-- `src/data/works.ts`: Editable portfolio case studies for software & product projects (stack/architecture specs, deliverables, outcomes).
-- `src/data/studio.ts`: Editable personal bio, metrics, capability tracks, 4-stage product workflow, and collaboration/advisory tracks.
-- `src/data/briefOptions.ts`: Editable local project brief intents, scope options, deliverable tags, timelines, and budget bands.
-- `src/components/`: `Navigation`, `HeroCharacter`, `WorksSection`, `WorkDetailModal`, `StudioSection`, `ProcessSection`, `BriefBuilder`, `Footer`.
-- `src/hooks/`: `useReducedMotion`, `useClipboard`.
-- `src/utils/briefFormatter.ts`: Pure Markdown/plain-text project brief formatter + local Blob download helper (covered by Vitest unit tests).
+This is a pure static Vite + React 19 + TypeScript website with no server or database. The project builds to `dist/` and runs on port 3000. It reuses the selected reference's crimson interactive 3D hero video/poster, bundled Helvetica Now Display fonts, and the existing tactile editorial visual system.
 
-## Visual Design Direction (Preserved from Reference)
-- **Design Movement**: Tactile Editorial Minimalism — high-contrast Swiss grotesk typography (`Helvetica Now Display`) floating over a deep crimson interactive hero stage and warm bone/charcoal editorial sections.
-- **Core Principles**:
-  1. Preserve the full-viewport (`100vh`) hero stage composition, typography scale, blurred intro whisper line, typewriter reveal, and capsule pill rhythm.
-  2. Maintain the exact palette: studio crimson (`#b80429` / `#8c0020`), warm bone (`#f7f3ee`), charcoal ink (`#171112`), moss-olive (`#5e6d24`), and soft blush (`#e98578`).
-  3. Keep interactions honest and local: frame-accurate horizontal scrub for mouse/touch, reduced-motion poster fallback, and strictly local project brief export.
-- **Signature Brand Color**: Studio Crimson (`#c4002a`).
+## Content Architecture
+
+`src/config/siteConfig.ts` owns the Iftikhar Zahid brand, hero messaging, navigation, contact placeholder, and hero actions. `src/data/works.ts` owns editable software and product case studies. `src/data/studio.ts` owns the About copy, metrics, capability cards, development expertise, workflow stages, and collaboration tracks. `src/data/briefOptions.ts` and `src/utils/briefFormatter.ts` own the local mobile/web/software project brief builder and exports.
+
+## Visual Design Direction
+
+The site preserves the reference's Tactile Editorial Minimalism: deep studio crimson, warm bone, charcoal ink, moss accents, high-contrast typography, floating capsule controls, and a full-viewport interactive character hero. The content adaptation positions Iftikhar as a mobile and web development expert with JavaScript and Java as core skills.

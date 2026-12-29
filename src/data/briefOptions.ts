@@ -12,10 +12,10 @@ export interface BriefIntentOption {
 export const briefIntents: BriefIntentOption[] = [
   {
     id: 'project',
-    label: 'Start a Product / Project',
+    label: 'Start a Mobile / Web Project',
     shortLabel: 'Project',
-    description: 'Software MVP, SaaS interface, launch page, or interactive product build.',
-    scopePlaceholder: 'e.g. Interactive onboarding & web app MVP for our new SaaS',
+    description: 'Mobile app, website, web application, JavaScript interface, or Java software build.',
+    scopePlaceholder: 'e.g. Mobile app MVP for our new service',
     notesPlaceholder:
       'Share what you are building, target launch window, key user problem, and any reference links...',
   },
@@ -23,8 +23,8 @@ export const briefIntents: BriefIntentOption[] = [
     id: 'roster',
     label: 'Growth & Advisory Sprint',
     shortLabel: 'Advisory',
-    description: 'Activation audits, funnel experiments, or focused product strategy sprints.',
-    scopePlaceholder: 'e.g. Growth & Activation Overhaul — 3-week sprint',
+    description: 'Development consultation, technical planning, or focused software sprint.',
+    scopePlaceholder: 'e.g. JavaScript web app development sprint',
     notesPlaceholder:
       'Share your current product stage, key metric or drop-off challenge, and preferred cadence...',
   },
@@ -40,12 +40,12 @@ export const briefIntents: BriefIntentOption[] = [
 ];
 
 export const briefDeliverables = [
-  'Product Strategy & Scoping',
-  'Web App MVP (React / TypeScript)',
-  'Growth & Activation Funnel',
-  'Design System & UI Polish',
-  'Launch & Landing Page',
-  'Advisory & Teardown',
+  'Mobile App Development',
+  'Web Development',
+  'JavaScript Interface',
+  'Java Software Development',
+  'UI / UX & Responsive Design',
+  'Technical Planning & Advisory',
 ] as const;
 
 export const briefTimelines = [

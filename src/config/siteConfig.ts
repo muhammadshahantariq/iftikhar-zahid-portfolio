@@ -15,22 +15,22 @@ export interface HeroIntentPill {
 }
 
 export const siteConfig = {
-  brandName: 'Shahan',
-  brandMark: 'Shahan®',
+  brandName: 'Iftikhar Zahid',
+  brandMark: 'Iftikhar Zahid®',
   brandSymbol: '✳︎',
-  studioTagline: 'Product, Growth & Software Portfolio',
-  contactEmail: 'hello@shahan.example',
-  locationLabel: 'Shahan Tariq · Product, Growth & Software (Editable Portfolio)',
-  availabilityNote: 'Open for product advisory, growth sprints & software collaborations',
+  studioTagline: 'Mobile & Web Development Portfolio',
+  contactEmail: 'hello@iftikhar.example',
+  locationLabel: 'Iftikhar Zahid · Mobile, Web & Software Development (Editable Portfolio)',
+  availabilityNote: 'Open for mobile apps, web products & software collaborations',
   hero: {
     videoSrc: '/media/feltling-hero.mp4',
     posterSrc: '/media/poster.webp',
     posterAlt:
       'Interactive 3D character guide on a crimson studio backdrop looking toward the visitor',
-    introLineOne: "Hey there, I'm Shahan,",
-    introLineTwo: 'Product, Growth & Software Builder',
+    introLineOne: "Hey there, I'm Iftikhar,",
+    introLineTwo: 'Mobile & Web Development Expert',
     typewriterDefault:
-      'Glad you stopped by. I build products people actually use. What are we shipping?',
+      'Glad you stopped by. I build mobile apps and web products people actually use. What are we shipping?',
     scrubSensitivity: 0.85,
   },
   navLinks: [
@@ -46,20 +46,20 @@ export const siteConfig = {
   heroIntentPills: [
     {
       id: 'pitch',
-      label: 'Pitch a product idea',
+      label: 'Start a project',
       action: 'brief',
       targetId: 'brief',
       briefIntent: 'project',
       characterLine:
-        'Got a software product or growth experiment in mind? Scope it below and export a clean brief.',
+        'Got a mobile app, website, or software idea in mind? Scope it below and export a clean brief.',
     },
     {
       id: 'work',
-      label: 'About & experience',
+      label: 'About & skills',
       action: 'scroll',
       targetId: 'about',
       characterLine:
-        'See how I blend product strategy, growth loops, and hands-on software craft.',
+        'See my mobile development, web development, JavaScript, Java, and product skills.',
     },
     {
       id: 'hello',

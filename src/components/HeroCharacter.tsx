@@ -212,7 +212,7 @@ export function HeroCharacter({ onSelectIntent }: HeroCharacterProps) {
       id="top"
       ref={heroRef}
       className="hero"
-      aria-label="Shahan interactive 3D character portfolio hero"
+      aria-label="Iftikhar Zahid interactive 3D character portfolio hero"
       onKeyDown={handleHeroKeyDown}
     >
       <div className="hero-stage" aria-hidden="true">

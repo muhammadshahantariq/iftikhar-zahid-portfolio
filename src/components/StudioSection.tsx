@@ -16,11 +16,12 @@ export function StudioSection({ onSelectOpening }: StudioSectionProps) {
         <div className="section-head">
           <div>
             <span className="eyebrow eyebrow-light">About Me · Growth &amp; Product</span>
-            <h2 className="section-title">Product craft, tuned for real growth.</h2>
+            <h2 className="section-title">Mobile and web products, built properly.</h2>
           </div>
           <p className="section-lead">
-            I&apos;m Shahan Tariq — working at the intersection of growth, product
-            strategy, and hands-on software. Edit this section in{' '}
+            I&apos;m <strong>Iftikhar Zahid</strong> — a mobile and web development expert
+            who works across product thinking, clean interfaces, and hands-on software.
+            JavaScript and Java are part of my core toolkit. Edit this section in{' '}
             <code>src/data/studio.ts</code> anytime to add your personal story, links,
             and milestones.
           </p>

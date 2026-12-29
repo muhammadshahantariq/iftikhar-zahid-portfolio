@@ -56,39 +56,39 @@ export const studioStats: StudioStat[] = [
 
 export const studioCapabilities: StudioCapability[] = [
   {
-    id: 'product-strategy',
+    id: 'mobile-development',
     index: '01',
-    title: 'Product Strategy & Scoping',
+    title: 'Mobile Development',
     summary:
-      'Sharpening ambiguous ideas into focused roadmaps, clear user flows, and high-leverage features that solve real customer pain.',
+      'Building polished, responsive mobile experiences with a focus on clear flows, reliable performance, and user-friendly interfaces.',
     deliverables: [
-      'Problem framing & user journey maps',
-      'MVP scope & prioritization matrix',
-      'Competitive teardown & positioning',
+      'Cross-platform app interfaces & flows',
+      'Mobile-first UX and responsive layouts',
+      'Production-ready app architecture',
     ],
   },
   {
-    id: 'software-mvps',
+    id: 'web-development',
     index: '02',
-    title: 'Software & Web App Builds',
+    title: 'Web Development',
     summary:
-      'Hands-on frontend and product engineering with React, TypeScript, and modern web tooling—built for speed, clarity, and polish.',
+      'Creating fast, accessible websites and web applications that turn ideas into useful digital products.',
     deliverables: [
-      'Responsive React + TypeScript interfaces',
-      'Interactive prototypes & live sandboxes',
+      'Responsive websites and web apps',
+      'Interactive UI and API-ready flows',
       'Clean, maintainable component systems',
     ],
   },
   {
-    id: 'growth-loops',
+    id: 'javascript-java',
     index: '03',
-    title: 'Growth & Activation Systems',
+    title: 'JavaScript & Java',
     summary:
-      'Turning curious visitors into active users through friction-free onboarding, clear value moments, and measurable acquisition loops.',
+      'Using JavaScript for interactive web experiences and Java for structured software development, logic, and scalable foundations.',
     deliverables: [
-      'Activation funnel & drop-off audits',
-      'Referral, pricing & lifecycle experiments',
-      'Launch telemetry & conversion tracking',
+      'JavaScript interfaces and interactions',
+      'Java application logic and foundations',
+      'Readable, reusable, tested code',
     ],
   },
   {
@@ -180,29 +180,29 @@ export const processStages: ProcessStage[] = [
 export const studioOpenings: StudioOpening[] = [
   {
     id: 'product-sprint',
-    role: '0 → 1 Product & MVP Sprint',
+    role: 'Mobile App Development Sprint',
     type: 'Project Collaboration · Remote',
     location: '2–6 Week Engagement',
     summary:
-      'Go from an early product idea to a sharp, launch-ready web app, SaaS interface, or interactive showcase.',
-    focus: ['Product Scope', 'React / TypeScript', 'Launch Ready'],
+      'Go from an early app idea to a polished, launch-ready mobile experience with clear screens and dependable flows.',
+    focus: ['Mobile UI', 'JavaScript', 'Launch Ready'],
   },
   {
     id: 'growth-audit',
-    role: 'Growth & Activation Overhaul',
+    role: 'Web Development Build',
     type: 'Advisory / Sprint · Remote',
     location: '2–4 Week Engagement',
     summary:
-      'Diagnose signup drop-offs, redesign onboarding flows, and build repeatable acquisition & referral loops.',
-    focus: ['Activation Funnel', 'Onboarding UX', 'Experimentation'],
+      'Build a responsive website or web application with strong UX, clean frontend code, and a clear path to launch.',
+    focus: ['Web Apps', 'JavaScript', 'Responsive UX'],
   },
   {
     id: 'portfolio-site',
-    role: 'Custom Website & Product Showcase',
+    role: 'Java Software Project',
     type: 'Fixed Scope · Remote',
     location: '1–3 Week Engagement',
     summary:
-      'Editorial landing pages, founder portfolios, and interactive product launches built with speed and character.',
-    focus: ['Brand Story', 'Interactive UI', 'Fast Delivery'],
+      'Structure a reliable Java software project with clear logic, maintainable code, and a practical development plan.',
+    focus: ['Java', 'Software Logic', 'Clean Code'],
   },
 ];

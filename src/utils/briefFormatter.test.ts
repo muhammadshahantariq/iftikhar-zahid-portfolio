@@ -17,17 +17,17 @@ describe('briefFormatter', () => {
         headline: 'Interactive onboarding for SaaS launch',
         timeline: '4–6 weeks (Full Build)',
         budget: 'Sprint / Fixed Scope',
-        deliverables: ['Product Strategy & Scoping', 'Web App MVP (React / TypeScript)'],
+        deliverables: ['Mobile App Development', 'Web Development'],
         notes: 'Looking for a fast, high-contrast web experience.',
         referenceWork: 'PulseDesk — AI Support Triage',
       },
       fixedDate
     );
 
-    expect(md).toContain('# Shahan Local Project Brief (SHN-20260615)');
-    expect(md).toContain('hello@shahan.example');
+    expect(md).toContain('# Iftikhar Zahid Local Project Brief (IFZ-20260615)');
+    expect(md).toContain('hello@iftikhar.example');
     expect(md).toContain('Product / Software Project');
-    expect(md).toContain('- [x] Product Strategy & Scoping');
+    expect(md).toContain('- [x] Mobile App Development');
     expect(md).toContain('Reference Case Study**: PulseDesk — AI Support Triage');
     expect(md).toContain('Nothing was transmitted externally');
   });
@@ -41,7 +41,7 @@ describe('briefFormatter', () => {
         headline: 'Quick intro',
         timeline: 'Exploratory / Scoping',
         budget: 'Just Exploring / Say Hello',
-        deliverables: ['Product Strategy & Scoping'],
+        deliverables: ['Mobile App Development'],
         notes: 'Would love to connect on growth.',
       },
       fixedDate
@@ -53,7 +53,7 @@ describe('briefFormatter', () => {
   });
 
   it('creates clean deterministic reference codes and safe filenames', () => {
-    expect(createBriefReferenceCode(fixedDate)).toBe('SHN-20260615');
+    expect(createBriefReferenceCode(fixedDate)).toBe('IFZ-20260615');
     expect(
       buildBriefFilename({
         intent: 'project',
@@ -65,6 +65,6 @@ describe('briefFormatter', () => {
         deliverables: [],
         notes: '',
       })
-    ).toBe('shahan-brief-saas-launch-web-growth.md');
+    ).toBe('iftikhar-brief-saas-launch-web-growth.md');
   });
 });
