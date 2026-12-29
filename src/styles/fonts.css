@@ -1,0 +1,19 @@
+@font-face {
+  font-family: 'HelveticaNowDisplay-Medium';
+  src:
+    url('/fonts/HelveticaNowDisplay-Medium.woff2') format('woff2'),
+    url('/fonts/HelveticaNowDisplay-Medium.woff') format('woff');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'HelveticaNowDisplayW01-Rg';
+  src:
+    url('/fonts/HelveticaNowDisplayW01-Rg.woff2') format('woff2'),
+    url('/fonts/HelveticaNowDisplayW01-Rg.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

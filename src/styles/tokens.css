@@ -1,0 +1,36 @@
+:root {
+  --font-heading: 'HelveticaNowDisplay-Medium', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'HelveticaNowDisplayW01-Rg', 'Helvetica Neue', Arial, sans-serif;
+
+  /* Core Crimson Felt Palette (derived from original hero & character) */
+  --crimson-bright: #e8173c;
+  --crimson-core: #c4002a;
+  --crimson-deep: #8c0020;
+  --crimson-ink: #470413;
+  --crimson-night: #1d060b;
+
+  /* Tactile Material Accents (from wool felt character) */
+  --wool-bone: #f6f1ea;
+  --wool-card: #fffcf8;
+  --wool-border: rgba(23, 17, 18, 0.12);
+  --wool-moss: #607026;
+  --wool-moss-soft: #eef2dc;
+  --wool-blush: #ef9183;
+
+  /* Ink & Surface Neutrals */
+  --ink-primary: #171112;
+  --ink-secondary: #56494b;
+  --ink-muted: #7b6b6e;
+  --white: #ffffff;
+  --white-soft: rgba(255, 255, 255, 0.78);
+  --white-hairline: rgba(255, 255, 255, 0.18);
+
+  /* Layout & Radius */
+  --container-max: 1240px;
+  --radius-pill: 9999px;
+  --radius-card: 24px;
+  --radius-panel: 18px;
+
+  /* Motion */
+  --ease-tactile: cubic-bezier(0.22, 1, 0.36, 1);
+}
