@@ -10,13 +10,11 @@ Visit the live website here: **[feltling-ky5p36qh.manus.space](https://feltling-
 
 ## Visual Preview
 
-The repository includes the visual assets used by the interactive portfolio. Here are a few of the current visual references:
+These are screenshots from the actual live website, captured at desktop and mobile breakpoints:
 
-![Interactive 3D portfolio hero](public/media/poster.webp)
+![Iftikhar Zahid portfolio desktop screenshot](docs/screenshots/portfolio-desktop.png)
 
-![Tactile portfolio visual reference](public/media/work-signal-booth.webp)
-
-![Additional portfolio visual reference](public/media/work-looma-stories.webp)
+![Iftikhar Zahid portfolio mobile screenshot](docs/screenshots/portfolio-mobile.png)
 
 ## Highlights
 
