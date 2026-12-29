@@ -14,16 +14,16 @@ export interface ProjectBriefInput {
 }
 
 const INTENT_LABELS: Record<BriefIntentId, string> = {
-  project: 'Project Commission',
-  roster: 'Studio Roster Application',
-  hello: 'Quick Hello & Licensing',
+  project: 'Product / Software Project',
+  roster: 'Growth & Advisory Sprint',
+  hello: 'Quick Hello & Connect',
 };
 
 export function createBriefReferenceCode(date: Date = new Date()): string {
   const y = date.getUTCFullYear();
   const m = String(date.getUTCMonth() + 1).padStart(2, '0');
   const d = String(date.getUTCDate()).padStart(2, '0');
-  return `FLT-${y}${m}${d}`;
+  return `SHN-${y}${m}${d}`;
 }
 
 export function formatBriefMarkdown(
@@ -33,12 +33,12 @@ export function formatBriefMarkdown(
   const ref = createBriefReferenceCode(date);
   const sender = input.senderName.trim() || 'Unnamed sender';
   const org = input.organization.trim() || 'Independent / TBD';
-  const headline = input.headline.trim() || 'Untitled Feltling inquiry';
+  const headline = input.headline.trim() || 'Untitled portfolio inquiry';
   const notes =
-    input.notes.trim() || 'No extra notes yet — add creative context before sharing.';
+    input.notes.trim() || 'No extra notes yet — add project context before sharing.';
 
   const lines: string[] = [
-    `# Feltling Local Project Brief (${ref})`,
+    `# ${siteConfig.brandName} Local Project Brief (${ref})`,
     '',
     `- **Prepared for**: ${siteConfig.brandName} (${siteConfig.contactEmail})`,
     `- **Inquiry Track**: ${INTENT_LABELS[input.intent]}`,
@@ -52,7 +52,7 @@ export function formatBriefMarkdown(
 
   if (input.intent !== 'hello') {
     lines.push(`- **Target Timing**: ${input.timeline}`);
-    lines.push(`- **Budget / Rate Band**: ${input.budget}`);
+    lines.push(`- **Engagement Format**: ${input.budget}`);
   }
 
   if (input.intent === 'project') {
@@ -62,7 +62,7 @@ export function formatBriefMarkdown(
         lines.push(`- [x] ${item}`);
       }
     } else {
-      lines.push('- [ ] Open to studio recommendation');
+      lines.push('- [ ] Open to recommendation');
     }
   }
 
@@ -84,7 +84,7 @@ export function buildBriefFilename(input: ProjectBriefInput): string {
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '')
     .slice(0, 36);
-  return `feltling-brief-${slugBase || 'note'}.md`;
+  return `shahan-brief-${slugBase || 'note'}.md`;
 }
 
 export function downloadTextFile(filename: string, content: string): void {

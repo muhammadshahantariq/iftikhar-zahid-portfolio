@@ -8,63 +8,63 @@ import {
 describe('briefFormatter', () => {
   const fixedDate = new Date('2026-06-15T10:00:00.000Z');
 
-  it('formats a complete project commission brief with deliverables and local notice', () => {
+  it('formats a complete project brief with deliverables and local notice', () => {
     const md = formatBriefMarkdown(
       {
         intent: 'project',
         senderName: 'Mina Cho',
-        organization: 'Marrow Audio',
-        headline: 'Interactive wool character for autumn launch',
-        timeline: '6–8 weeks (Full Character)',
-        budget: '$25k – $50k (Character + Web Pack)',
-        deliverables: ['Interactive Hero Scrub Loop', 'Original 3D Brand Character'],
-        notes: 'Looking for a warm crimson tabletop aesthetic.',
-        referenceWork: 'Pip & The Signal Booth',
+        organization: 'PulseDesk',
+        headline: 'Interactive onboarding for SaaS launch',
+        timeline: '4–6 weeks (Full Build)',
+        budget: 'Sprint / Fixed Scope',
+        deliverables: ['Product Strategy & Scoping', 'Web App MVP (React / TypeScript)'],
+        notes: 'Looking for a fast, high-contrast web experience.',
+        referenceWork: 'PulseDesk — AI Support Triage',
       },
       fixedDate
     );
 
-    expect(md).toContain('# Feltling Local Project Brief (FLT-20260615)');
-    expect(md).toContain('hi@feltling.example');
-    expect(md).toContain('Project Commission');
-    expect(md).toContain('- [x] Interactive Hero Scrub Loop');
-    expect(md).toContain('Reference Case Study**: Pip & The Signal Booth');
+    expect(md).toContain('# Shahan Local Project Brief (SHN-20260615)');
+    expect(md).toContain('hello@shahan.example');
+    expect(md).toContain('Product / Software Project');
+    expect(md).toContain('- [x] Product Strategy & Scoping');
+    expect(md).toContain('Reference Case Study**: PulseDesk — AI Support Triage');
     expect(md).toContain('Nothing was transmitted externally');
   });
 
-  it('omits deliverables checklist and budget fields for quick hello notes', () => {
+  it('omits deliverables checklist and engagement fields for quick hello notes', () => {
     const md = formatBriefMarkdown(
       {
         intent: 'hello',
         senderName: 'Devon Reed',
-        organization: 'Frame Journal',
-        headline: 'Interview request',
+        organization: 'Beacon Labs',
+        headline: 'Quick intro',
         timeline: 'Exploratory / Scoping',
-        budget: 'Discuss / Roster Rate',
-        deliverables: ['Interactive Hero Scrub Loop'],
-        notes: 'Short Q&A on wool shader workflows.',
+        budget: 'Just Exploring / Say Hello',
+        deliverables: ['Product Strategy & Scoping'],
+        notes: 'Would love to connect on growth.',
       },
       fixedDate
     );
 
-    expect(md).toContain('Quick Hello & Licensing');
+    expect(md).toContain('Quick Hello & Connect');
     expect(md).not.toContain('## Requested Deliverables');
-    expect(md).not.toContain('Budget / Rate Band');
+    expect(md).not.toContain('Engagement Format');
   });
 
   it('creates clean deterministic reference codes and safe filenames', () => {
-    expect(createBriefReferenceCode(fixedDate)).toBe('FLT-20260615');
+    expect(createBriefReferenceCode(fixedDate)).toBe('SHN-20260615');
     expect(
       buildBriefFilename({
         intent: 'project',
         senderName: '',
         organization: '',
-        headline: 'Autumn Mascot: Web + Film!',
+        headline: 'SaaS Launch: Web + Growth!',
         timeline: '',
         budget: '',
         deliverables: [],
         notes: '',
       })
-    ).toBe('feltling-brief-autumn-mascot-web-film.md');
+    ).toBe('shahan-brief-saas-launch-web-growth.md');
   });
 });

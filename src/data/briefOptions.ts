@@ -12,52 +12,52 @@ export interface BriefIntentOption {
 export const briefIntents: BriefIntentOption[] = [
   {
     id: 'project',
-    label: 'Commission a Project',
+    label: 'Start a Product / Project',
     shortLabel: 'Project',
-    description: 'Brand mascot, interactive web hero loop, or stop-motion campaign film.',
-    scopePlaceholder: 'e.g. Interactive felt mascot for our autumn product launch',
+    description: 'Software MVP, SaaS interface, launch page, or interactive product build.',
+    scopePlaceholder: 'e.g. Interactive onboarding & web app MVP for our new SaaS',
     notesPlaceholder:
-      'Share character personality, target launch window, key surfaces (web hero, film, packaging), and visual references...',
+      'Share what you are building, target launch window, key user problem, and any reference links...',
   },
   {
     id: 'roster',
-    label: 'Join the Studio Roster',
-    shortLabel: 'Roster',
-    description: 'Freelance groomers, lighting TDs, character riggers, and web motion engineers.',
-    scopePlaceholder: 'e.g. Senior Character Groomer — Houdini / Blender',
+    label: 'Growth & Advisory Sprint',
+    shortLabel: 'Advisory',
+    description: 'Activation audits, funnel experiments, or focused product strategy sprints.',
+    scopePlaceholder: 'e.g. Growth & Activation Overhaul — 3-week sprint',
     notesPlaceholder:
-      'Share your reel link (if public), primary discipline, timezone overlap, and upcoming weekly availability...',
+      'Share your current product stage, key metric or drop-off challenge, and preferred cadence...',
   },
   {
     id: 'hello',
-    label: 'Quick Hello & Licensing',
+    label: 'Quick Hello & Connect',
     shortLabel: 'Hello',
-    description: 'Press inquiries, speaking invites, art print licensing, or general studio notes.',
-    scopePlaceholder: 'e.g. Editorial feature on Feltling tactile web characters',
+    description: 'Partnerships, speaking, collaborations, or a quick intro note.',
+    scopePlaceholder: 'e.g. Quick intro about collaborating on a new product',
     notesPlaceholder:
-      'Write a short note with context, publication or event date, and how you would like us to follow up...',
+      'Write a short note with context, timeline, and how you would like to connect...',
   },
 ];
 
 export const briefDeliverables = [
-  'Interactive Hero Scrub Loop',
-  'Original 3D Brand Character',
-  'Campaign Short Film (15–30s)',
-  'Expression & Pose Sticker Kit',
-  '4K Packaging & Poster Stills',
-  'Web Engineering Handoff',
+  'Product Strategy & Scoping',
+  'Web App MVP (React / TypeScript)',
+  'Growth & Activation Funnel',
+  'Design System & UI Polish',
+  'Launch & Landing Page',
+  'Advisory & Teardown',
 ] as const;
 
 export const briefTimelines = [
-  'Next 4 weeks (Sprint)',
-  '6–8 weeks (Full Character)',
+  'Next 2–4 weeks (Sprint)',
+  '4–6 weeks (Full Build)',
   'Next quarter (Flexible)',
   'Exploratory / Scoping',
 ] as const;
 
 export const briefBudgets = [
-  '$15k – $25k (Single Hero Loop)',
-  '$25k – $50k (Character + Web Pack)',
-  '$50k – $90k (Full Campaign World)',
-  'Discuss / Roster Rate',
+  'Sprint / Fixed Scope',
+  'Monthly Advisory Retainer',
+  'Equity / Co-build Discussion',
+  'Just Exploring / Say Hello',
 ] as const;

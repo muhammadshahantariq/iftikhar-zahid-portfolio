@@ -14,13 +14,13 @@ export function ProcessSection({ onStartBriefFromProcess }: ProcessSectionProps)
       <div className="section-inner">
         <div className="section-head">
           <div>
-            <span className="eyebrow eyebrow-dark">Collaboration Process</span>
-            <h2 className="section-title">Four quiet steps from wool to web.</h2>
+            <span className="eyebrow eyebrow-dark">How I Work</span>
+            <h2 className="section-title">Four clear steps from idea to launch.</h2>
           </div>
           <p className="section-lead">
-            No bloated agency decks or mystery weeks. Every Feltling sprint runs through
-            four clear sign-off benches with live playblasts and browser prototypes along
-            the way.
+            No bloated slide decks or mystery weeks. Every product or growth sprint
+            moves through four focused stages with working prototypes and measurable
+            milestones.
           </p>
         </div>
 
@@ -68,7 +68,7 @@ export function ProcessSection({ onStartBriefFromProcess }: ProcessSectionProps)
             </div>
 
             <div className="process-box">
-              <h4>What leaves our bench</h4>
+              <h4>What gets shipped</h4>
               <ul className="modal-list">
                 {current.studioOutputs.map((item) => (
                   <li key={item}>{item}</li>

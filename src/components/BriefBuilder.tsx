@@ -95,7 +95,7 @@ export function BriefBuilder({ draft, onChangeDraft }: BriefBuilderProps) {
 
         <div className="local-notice-pill">
           <span aria-hidden="true">✳︎</span>
-          <span>Local-only studio brief tool — nothing is transmitted externally</span>
+          <span>Local-only brief builder — nothing is transmitted externally</span>
         </div>
 
         <div className="brief-intent-row" role="tablist" aria-label="Brief intent">
@@ -148,7 +148,7 @@ export function BriefBuilder({ draft, onChangeDraft }: BriefBuilderProps) {
                   className="field-input"
                   type="text"
                   value={draft.senderName}
-                  placeholder="e.g. Clara Lin"
+                  placeholder="e.g. Alex Rivera"
                   onChange={(e) =>
                     onChangeDraft((prev) => ({ ...prev, senderName: e.target.value }))
                   }
@@ -164,7 +164,7 @@ export function BriefBuilder({ draft, onChangeDraft }: BriefBuilderProps) {
                   className="field-input"
                   type="text"
                   value={draft.organization}
-                  placeholder="e.g. Alder Audio"
+                  placeholder="e.g. PulseDesk"
                   onChange={(e) =>
                     onChangeDraft((prev) => ({ ...prev, organization: e.target.value }))
                   }
@@ -173,8 +173,8 @@ export function BriefBuilder({ draft, onChangeDraft }: BriefBuilderProps) {
             </div>
 
             <div className="field-group">
-              <label className="field-label" htmlFor="brief-headline">
-                {draft.intent === 'roster' ? 'Role or craft discipline' : 'Project headline'}
+                <label className="field-label" htmlFor="brief-headline">
+                {draft.intent === 'roster' ? 'Sprint or advisory focus' : 'Project headline'}
               </label>
               <input
                 id="brief-headline"
@@ -211,8 +211,8 @@ export function BriefBuilder({ draft, onChangeDraft }: BriefBuilderProps) {
                 </div>
 
                 <div className="field-group">
-                  <label className="field-label" htmlFor="brief-budget">
-                    {draft.intent === 'roster' ? 'Rate / engagement' : 'Budget band'}
+                    <label className="field-label" htmlFor="brief-budget">
+                    Engagement format
                   </label>
                   <select
                     id="brief-budget"
@@ -311,7 +311,7 @@ export function BriefBuilder({ draft, onChangeDraft }: BriefBuilderProps) {
                 {downloadNote ||
                   (briefClipboard.copied
                     ? `Brief copied locally. Paste into an email addressed to ${siteConfig.contactEmail}.`
-                    : `Ready to export locally. Send via your own mail client to ${siteConfig.contactEmail} (placeholder studio address).`)}
+                    : `Ready to export locally. Send via your own mail client to ${siteConfig.contactEmail} (placeholder contact address).`)}
               </p>
             </div>
         </div>

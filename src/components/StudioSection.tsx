@@ -11,17 +11,18 @@ interface StudioSectionProps {
 
 export function StudioSection({ onSelectOpening }: StudioSectionProps) {
   return (
-    <section id="studio" className="section-shell section-night">
+    <section id="about" className="section-shell section-night">
       <div className="section-inner">
         <div className="section-head">
           <div>
-            <span className="eyebrow eyebrow-light">The Studio · Craft &amp; Bench</span>
-            <h2 className="section-title">Tactile craft, tuned for real screens.</h2>
+            <span className="eyebrow eyebrow-light">About Me · Growth &amp; Product</span>
+            <h2 className="section-title">Product craft, tuned for real growth.</h2>
           </div>
           <p className="section-lead">
-            Feltling is a small-batch 3D character house combining handmade needle-felt
-            aesthetics with lightweight browser playback. We treat every stray wool fiber
-            and 4-frame keyframe with the same stubborn care.
+            I&apos;m Shahan Tariq — working at the intersection of growth, product
+            strategy, and hands-on software. Edit this section in{' '}
+            <code>src/data/studio.ts</code> anytime to add your personal story, links,
+            and milestones.
           </p>
         </div>
 
@@ -50,14 +51,14 @@ export function StudioSection({ onSelectOpening }: StudioSectionProps) {
           ))}
         </div>
 
-        <div id="openings" className="openings-block">
+        <div id="collaborate" className="openings-block">
           <div className="openings-head">
-            <span className="eyebrow eyebrow-light">Openings &amp; Freelance Roster</span>
-            <h3 className="openings-title">Pull up a stool at the Feltling bench.</h3>
+            <span className="eyebrow eyebrow-light">Ways to Collaborate</span>
+            <h3 className="openings-title">Let&apos;s ship something sharp together.</h3>
             <p className="section-lead">
-              We partner with independent groomers, miniature lighting TDs, and motion
-              engineers on sprint-based studio productions. Pick a role to prefill a local
-              roster introduction brief.
+              Whether you need a 0-to-1 software MVP, a growth &amp; activation
+              overhaul, or a custom product showcase, pick a track below to prefill a
+              local brief.
             </p>
           </div>
 
@@ -80,13 +81,13 @@ export function StudioSection({ onSelectOpening }: StudioSectionProps) {
                 </div>
 
                 <div>
-                  <button
-                    type="button"
-                    className="pill"
-                    onClick={() => onSelectOpening(opening)}
-                  >
-                    Prepare roster brief →
-                  </button>
+                    <button
+                      type="button"
+                      className="pill"
+                      onClick={() => onSelectOpening(opening)}
+                    >
+                      Scope this track →
+                    </button>
                 </div>
               </div>
             ))}

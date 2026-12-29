@@ -23,13 +23,13 @@ export function WorksSection({ onInspectWork }: WorksSectionProps) {
       <div className="section-inner">
         <div className="section-head">
           <div>
-            <span className="eyebrow eyebrow-dark">Selected Works · 2025–2026</span>
-            <h2 className="section-title">Characters built to hold a room.</h2>
+            <span className="eyebrow eyebrow-dark">Selected Products &amp; Software · 2025–2026</span>
+            <h2 className="section-title">Products built to earn their keep.</h2>
           </div>
           <p className="section-lead">
-            Every Feltling character starts as a wool silhouette and finishes as a
-            frame-accurate web loop, broadcast film, or miniature packaging world. Inspect
-            any study below for material and rig specs.
+            Sample software and product case studies ready to customize with your own
+            launches. Inspect any card below for stack, deliverables, and growth
+            outcomes.
           </p>
         </div>
 

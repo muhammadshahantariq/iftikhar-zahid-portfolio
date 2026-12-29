@@ -19,7 +19,7 @@ const initialDraft: BriefDraftState = {
   headline: '',
   timeline: briefTimelines[1],
   budget: briefBudgets[1],
-  deliverables: ['Interactive Hero Scrub Loop', 'Original 3D Brand Character'],
+  deliverables: ['Product Strategy & Scoping', 'Web App MVP (React / TypeScript)'],
   notes: '',
   referenceWork: '',
 };

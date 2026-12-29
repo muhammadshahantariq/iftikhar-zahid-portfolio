@@ -15,28 +15,29 @@ export interface HeroIntentPill {
 }
 
 export const siteConfig = {
-  brandName: 'Feltling',
-  brandMark: 'Feltling®',
+  brandName: 'Shahan',
+  brandMark: 'Shahan®',
   brandSymbol: '✳︎',
-  studioTagline: 'Tactile 3D Character & Stop-Motion Studio',
-  contactEmail: 'hi@feltling.example',
-  locationLabel: 'Studio 4B, Alder Lane · Portland & Bristol (Fictional Demo Studio)',
-  availabilityNote: 'Booking Q2–Q3 character sprints & interactive web loops',
+  studioTagline: 'Product, Growth & Software Portfolio',
+  contactEmail: 'hello@shahan.example',
+  locationLabel: 'Shahan Tariq · Product, Growth & Software (Editable Portfolio)',
+  availabilityNote: 'Open for product advisory, growth sprints & software collaborations',
   hero: {
     videoSrc: '/media/feltling-hero.mp4',
     posterSrc: '/media/poster.webp',
-    posterAlt: 'Pip, a handmade red-backdrop wool felt 3D character in an olive collared shirt looking toward the viewer',
-    introLineOne: 'Hey there, meet Pip,',
-    introLineTwo: "Feltling's Tactile Character & Motion Guide",
+    posterAlt:
+      'Interactive 3D character guide on a crimson studio backdrop looking toward the visitor',
+    introLineOne: "Hey there, I'm Shahan,",
+    introLineTwo: 'Product, Growth & Software Builder',
     typewriterDefault:
-      'Glad you stopped in. Tactile craft finds us. Now, what are we shaping?',
+      'Glad you stopped by. I build products people actually use. What are we shipping?',
     scrubSensitivity: 0.85,
   },
   navLinks: [
     { label: 'Works', href: '#works' },
-    { label: 'Studio', href: '#studio' },
+    { label: 'About', href: '#about' },
     { label: 'Process', href: '#process' },
-    { label: 'Openings', href: '#openings' },
+    { label: 'Collaborate', href: '#collaborate' },
   ] as NavItem[],
   navCta: {
     label: 'Get in touch',
@@ -45,34 +46,37 @@ export const siteConfig = {
   heroIntentPills: [
     {
       id: 'pitch',
-      label: 'Pitch us an idea',
+      label: 'Pitch a product idea',
       action: 'brief',
       targetId: 'brief',
       briefIntent: 'project',
-      characterLine: 'Love a fresh brief. Pick your deliverables below and pack a clean Markdown note.',
+      characterLine:
+        'Got a software product or growth experiment in mind? Scope it below and export a clean brief.',
     },
     {
       id: 'work',
-      label: 'Come work here',
+      label: 'About & experience',
       action: 'scroll',
-      targetId: 'openings',
-      briefIntent: 'roster',
-      characterLine: 'Groomers, lighters, and motion engineers — check our open studio benches below.',
+      targetId: 'about',
+      characterLine:
+        'See how I blend product strategy, growth loops, and hands-on software craft.',
     },
     {
       id: 'hello',
-      label: 'Send a brief hello',
+      label: 'Send a quick hello',
       action: 'brief',
       targetId: 'brief',
       briefIntent: 'hello',
-      characterLine: 'Press, licensing, or a quick studio note — draft it locally in thirty seconds.',
+      characterLine:
+        'Advisory, partnerships, or a quick intro — draft a crisp note locally in thirty seconds.',
     },
     {
       id: 'operate',
-      label: 'See how we operate',
+      label: 'See how I work',
       action: 'scroll',
       targetId: 'process',
-      characterLine: 'From raw wool silhouette to 4-frame web scrub packs — here is our four-stage bench.',
+      characterLine:
+        'From problem discovery to shipped software and measurable growth — here is my four-stage flow.',
     },
   ] as HeroIntentPill[],
 };

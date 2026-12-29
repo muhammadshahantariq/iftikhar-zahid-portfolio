@@ -9,7 +9,7 @@ export function Footer() {
       <div className="footer-inner">
         <div className="footer-top">
           <div>
-            <a href="#top" className="logo" aria-label="Back to Feltling hero">
+            <a href="#top" className="logo" aria-label="Back to top">
               <span className="t">{siteConfig.brandMark}</span>
               <span className="s" aria-hidden="true">
                 {siteConfig.brandSymbol}
@@ -40,7 +40,7 @@ export function Footer() {
         <div className="footer-bottom">
           <span>{siteConfig.locationLabel}</span>
           <span>
-            Studio desk:{' '}
+            Contact:{' '}
             <button
               type="button"
               className="footer-email-btn"

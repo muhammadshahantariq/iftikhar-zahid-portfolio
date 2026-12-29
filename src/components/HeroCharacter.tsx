@@ -212,7 +212,7 @@ export function HeroCharacter({ onSelectIntent }: HeroCharacterProps) {
       id="top"
       ref={heroRef}
       className="hero"
-      aria-label="Feltling interactive 3D character showcase"
+      aria-label="Shahan interactive 3D character portfolio hero"
       onKeyDown={handleHeroKeyDown}
     >
       <div className="hero-stage" aria-hidden="true">
@@ -275,7 +275,7 @@ export function HeroCharacter({ onSelectIntent }: HeroCharacterProps) {
             className={`pill o${copied ? ' copied' : ''}`}
             id="copy"
             onClick={() => void copy(siteConfig.contactEmail)}
-            aria-label={`Copy studio email ${siteConfig.contactEmail}`}
+            aria-label={`Copy contact email ${siteConfig.contactEmail}`}
           >
             <span>
               {copied ? (
@@ -288,7 +288,7 @@ export function HeroCharacter({ onSelectIntent }: HeroCharacterProps) {
                 </>
               ) : (
                 <>
-                  Reach us: <u>{siteConfig.contactEmail}</u>
+                  Reach out: <u>{siteConfig.contactEmail}</u>
                 </>
               )}
             </span>
