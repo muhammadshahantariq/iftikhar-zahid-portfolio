@@ -4,6 +4,20 @@ A responsive, interactive portfolio website for **Iftikhar Zahid**, focused on m
 
 The site uses a tactile editorial visual style with a crimson interactive 3D character hero, animated text reveals, animated skills typography, responsive layouts, project detail modals, an About profile section, a development capabilities section, a collaboration workflow, and a local-only project brief builder.
 
+## Live Preview
+
+Visit the live website here: **[feltling-ky5p36qh.manus.space](https://feltling-ky5p36qh.manus.space)**
+
+## Visual Preview
+
+The repository includes the visual assets used by the interactive portfolio. Here are a few of the current visual references:
+
+![Interactive 3D portfolio hero](public/media/poster.webp)
+
+![Tactile portfolio visual reference](public/media/work-signal-booth.webp)
+
+![Additional portfolio visual reference](public/media/work-looma-stories.webp)
+
 ## Highlights
 
 - Interactive 3D character hero with pointer, touch, and keyboard frame scrubbing.
