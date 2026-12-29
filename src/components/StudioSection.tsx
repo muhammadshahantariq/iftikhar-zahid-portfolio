@@ -15,7 +15,7 @@ export function StudioSection({ onSelectOpening }: StudioSectionProps) {
       <div className="section-inner">
         <div className="section-head">
           <div>
-            <span className="eyebrow eyebrow-light">About Me · Growth &amp; Product</span>
+            <span className="eyebrow eyebrow-light">About Iftikhar · Growth &amp; Product</span>
             <h2 className="section-title">Mobile and web products, built properly.</h2>
           </div>
           <p className="section-lead">
@@ -25,6 +25,28 @@ export function StudioSection({ onSelectOpening }: StudioSectionProps) {
             <code>src/data/studio.ts</code> anytime to add your personal story, links,
             and milestones.
           </p>
+        </div>
+
+        <div className="about-profile-card">
+          <div className="about-profile-photo-wrap">
+            <img
+              className="about-profile-photo"
+              src="/media/poster.webp"
+              alt="Temporary profile image placeholder for Iftikhar Zahid"
+              width={960}
+              height={1080}
+            />
+            <span className="about-profile-photo-note">Replace with Iftikhar&apos;s photo</span>
+          </div>
+          <div className="about-profile-copy">
+            <span className="eyebrow eyebrow-light">Iftikhar Zahid</span>
+            <h3>Mobile &amp; Web Development Expert</h3>
+            <p>
+              I build practical mobile apps, responsive websites, and software experiences
+              using JavaScript and Java. This photo is a temporary visual placeholder until
+              your personal image is added.
+            </p>
+          </div>
         </div>
 
         <div className="stats-grid">

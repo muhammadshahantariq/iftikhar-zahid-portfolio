@@ -478,7 +478,69 @@ textarea:focus-visible {
   color: var(--white-soft);
 }
 
-/* ==========================================================================
+.about-profile-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin: 8px 0 48px;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--white-hairline);
+  border-radius: var(--radius-card);
+}
+
+.about-profile-photo-wrap {
+  position: relative;
+  min-height: 280px;
+  overflow: hidden;
+  border-radius: 18px;
+  background: var(--crimson-deep);
+}
+
+.about-profile-photo {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  object-fit: cover;
+  object-position: 70% center;
+  display: block;
+  filter: saturate(0.9);
+}
+
+.about-profile-photo-note {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  padding: 6px 11px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: var(--radius-pill);
+  background: rgba(23, 6, 10, 0.72);
+  color: var(--white);
+  font-size: 12px;
+}
+
+.about-profile-copy {
+  align-self: center;
+  padding: 8px 6px;
+}
+
+.about-profile-copy h3 {
+  max-width: 13ch;
+  margin-bottom: 14px;
+  font-family: var(--font-heading);
+  font-size: clamp(28px, 4vw, 48px);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.about-profile-copy p {
+  max-width: 48ch;
+  color: var(--white-soft);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ===========================================================================
    WORKS SECTION & CASE STUDY CARDS
    ========================================================================== */
 .filter-row {
@@ -1410,6 +1472,15 @@ textarea:focus-visible {
     justify-content: space-between;
     align-items: flex-end;
     margin-bottom: 48px;
+  }
+  .about-profile-card {
+    grid-template-columns: minmax(260px, 0.7fr) minmax(0, 1.3fr);
+    gap: 42px;
+    padding: 24px;
+  }
+  .about-profile-photo-wrap,
+  .about-profile-photo {
+    min-height: 360px;
   }
   .works-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
