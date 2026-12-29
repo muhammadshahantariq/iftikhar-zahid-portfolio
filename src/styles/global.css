@@ -478,6 +478,65 @@ textarea:focus-visible {
   color: var(--white-soft);
 }
 
+/* Global text reveal: headings and copy rise into place as each section renders. */
+.section-shell .eyebrow,
+.section-shell .section-title,
+.section-shell .section-lead,
+.section-shell .work-meta-row,
+.section-shell .work-title,
+.section-shell .work-summary,
+.section-shell .spec-chip,
+.section-shell .work-actions,
+.section-shell .stat-value,
+.section-shell .stat-label,
+.section-shell .stat-detail,
+.section-shell .capability-index,
+.section-shell .capability-title,
+.section-shell .capability-summary,
+.section-shell .capability-list,
+.section-shell .opening-meta,
+.section-shell .opening-role,
+.section-shell .opening-summary,
+.section-shell .opening-tags,
+.section-shell .stage-tab-step,
+.section-shell .stage-tab-title,
+.section-shell .stage-tab-duration,
+.section-shell .process-stage-badge,
+.section-shell .process-headline,
+.section-shell .process-desc,
+.section-shell .process-box,
+.section-shell .local-notice-pill,
+.section-shell .brief-intent-btn,
+.section-shell .field-label,
+.section-shell .brief-status-note,
+.section-shell .brief-actions {
+  animation: text-reveal 0.72s var(--ease-tactile) both;
+}
+
+.section-shell .section-title { animation-delay: 80ms; }
+.section-shell .section-lead { animation-delay: 140ms; }
+.section-shell .work-title,
+.section-shell .capability-title,
+.section-shell .opening-role,
+.section-shell .process-headline { animation-delay: 100ms; }
+.section-shell .work-summary,
+.section-shell .capability-summary,
+.section-shell .opening-summary,
+.section-shell .process-desc { animation-delay: 170ms; }
+
+@keyframes text-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    clip-path: inset(0 0 0 0);
+  }
+}
+
 .about-profile-card {
   display: grid;
   grid-template-columns: 1fr;
@@ -1613,8 +1672,40 @@ textarea:focus-visible {
   .stats-grid,
   .capabilities-grid,
   .openings-block,
-  .skills-marquee-track {
+  .skills-marquee-track,
+  .section-shell .eyebrow,
+  .section-shell .section-title,
+  .section-shell .section-lead,
+  .section-shell .work-meta-row,
+  .section-shell .work-title,
+  .section-shell .work-summary,
+  .section-shell .spec-chip,
+  .section-shell .work-actions,
+  .section-shell .stat-value,
+  .section-shell .stat-label,
+  .section-shell .stat-detail,
+  .section-shell .capability-index,
+  .section-shell .capability-title,
+  .section-shell .capability-summary,
+  .section-shell .capability-list,
+  .section-shell .opening-meta,
+  .section-shell .opening-role,
+  .section-shell .opening-summary,
+  .section-shell .opening-tags,
+  .section-shell .stage-tab-step,
+  .section-shell .stage-tab-title,
+  .section-shell .stage-tab-duration,
+  .section-shell .process-stage-badge,
+  .section-shell .process-headline,
+  .section-shell .process-desc,
+  .section-shell .process-box,
+  .section-shell .local-notice-pill,
+  .section-shell .brief-intent-btn,
+  .section-shell .field-label,
+  .section-shell .brief-status-note,
+  .section-shell .brief-actions {
     animation: none;
+    clip-path: none;
   }
 }
 
