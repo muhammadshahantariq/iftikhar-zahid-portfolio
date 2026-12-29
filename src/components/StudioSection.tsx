@@ -49,6 +49,27 @@ export function StudioSection({ onSelectOpening }: StudioSectionProps) {
           </div>
         </div>
 
+        <div className="skills-marquee" aria-label="Iftikhar Zahid skills">
+          <div className="skills-marquee-track">
+            <span>Mobile Development</span>
+            <i aria-hidden="true">✳︎</i>
+            <span>Web Development</span>
+            <i aria-hidden="true">✳︎</i>
+            <span>JavaScript</span>
+            <i aria-hidden="true">✳︎</i>
+            <span>Java</span>
+            <i aria-hidden="true">✳︎</i>
+            <span>Mobile Development</span>
+            <i aria-hidden="true">✳︎</i>
+            <span>Web Development</span>
+            <i aria-hidden="true">✳︎</i>
+            <span>JavaScript</span>
+            <i aria-hidden="true">✳︎</i>
+            <span>Java</span>
+            <i aria-hidden="true">✳︎</i>
+          </div>
+        </div>
+
         <div className="stats-grid">
           {studioStats.map((stat) => (
             <div key={stat.label} className="stat-card">

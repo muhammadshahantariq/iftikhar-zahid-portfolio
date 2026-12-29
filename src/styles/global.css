@@ -540,6 +540,63 @@ textarea:focus-visible {
   line-height: 1.6;
 }
 
+.about-profile-card,
+.skills-marquee,
+.stats-grid,
+.capabilities-grid,
+.openings-block {
+  animation: about-rise 0.8s var(--ease-tactile) both;
+}
+
+.skills-marquee {
+  position: relative;
+  overflow: hidden;
+  margin: 0 0 48px;
+  padding: 18px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+.skills-marquee-track {
+  display: flex;
+  width: max-content;
+  align-items: center;
+  gap: 22px;
+  color: var(--wool-blush);
+  font-family: var(--font-heading);
+  font-size: clamp(20px, 3vw, 34px);
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+  animation: skills-slide 24s linear infinite;
+}
+
+.skills-marquee-track i {
+  color: var(--white);
+  font-size: 0.8em;
+  font-style: normal;
+}
+
+@keyframes about-rise {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes skills-slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
 /* ===========================================================================
    WORKS SECTION & CASE STUDY CARDS
    ========================================================================== */
@@ -1550,6 +1607,14 @@ textarea:focus-visible {
   .work-card:hover,
   .work-card:hover .work-media {
     transform: none;
+  }
+  .about-profile-card,
+  .skills-marquee,
+  .stats-grid,
+  .capabilities-grid,
+  .openings-block,
+  .skills-marquee-track {
+    animation: none;
   }
 }
 
